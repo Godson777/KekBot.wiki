@@ -55,3 +55,5 @@ Example:
 Example of a submission using an action with two blanks:
 
 "{1} whole messages with the phrase {2} have been removed. Whew, didn't think I could delete all {1} of those messages..."
+
+And **that** should be it. Suggesting responses were meant to be user friendly, though this guide was made to help make the process more understandable. If you have any questions or concerns, feel free to @mention a Chat Mod, or the Local Cuban. Or if no one responds, you can also write a `$ticket` (prefix varies depending on server).
