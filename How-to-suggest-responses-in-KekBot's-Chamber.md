@@ -3,3 +3,55 @@ So you wanna help add a response to KekBot, eh? Well, you've come to the right p
 First things first, call ~suggest in KekBot's Chamber.
 
 ![](https://puu.sh/sPH9y.png)
+
+Next, say "response".
+
+![](https://puu.sh/sPHfG.png)
+
+Great! Now, here's where things get a little complicated.
+
+Find the `#response-actions` channel.
+
+![](https://puu.sh/sPHm9.png)
+
+There, you'll find a list of every action KekBot has a response to, as well as a basic description of what the action is for, and an example of how it's normally used.
+
+![](https://puu.sh/sPHsd.png)
+
+For this example, I'll use `NOT_A_NUMBER`.
+
+...And before you ask, yes, the underlines are important.
+
+![](https://puu.sh/sPHAp.png)
+
+This action requires only one blank, which are filled in by KekBot depending on the action. When submitting responses, blanks are substituted with `{}`. So, for example...
+
+For KekBot to say "Since when was 'topkek' a number?"
+
+You'd have to type: "Since when was {} a number?"
+
+![](https://puu.sh/sPHPM.png)
+
+And that's the *basic* gist of it. Once your response is complete, KekBot automatically sends it over to Quality Control.
+
+The Quality Control squad consists of people who are familiar with a wide variety of memes, and have also been known to help submit "High Quality™" responses. They look through each response submission, and accept any "High Quality™" responses.
+
+...And reject any that aren't so high in "Quality™"
+
+![](https://puu.sh/sPKdo.png)
+
+"But wait!" You shout, "I've seen KekBot use the same blank *twice*!
+
+![](https://puu.sh/sPKgU.png)
+
+Ah yes, you *can* submit a response that uses the same blank more than once. Using "Numeric Blanks".
+
+Basically, instead of substituting blanks with `{}`, you can substitute a specific blank using `{number}`. Though keep in mind, if you decide to use numeric blanks, any other blanks **must** be filled with numeric blanks.
+
+Example:
+
+![](https://puu.sh/sPPvN.png)
+
+Example of a submission using an action with two blanks:
+
+"{1} whole messages with the phrase {2} have been removed. Whew, didn't think I could delete all {1} of those messages..."
