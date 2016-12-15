@@ -1,5 +1,25 @@
 So you wanna help add a response to KekBot, eh? Well, you've come to the right place. Here, I'll show you how to do just that.
 
+What are responses, you ask?
+
+KekBot now has a list of responses to different events, or "Actions", and randomly picks a response from the list to send.
+
+For example, when calling `$purge`, instead of saying "Successfully purged X messages.", KekBot could say:
+
+"Threw X messages into the trash!"
+
+"X messages have been erased from the history books." (Courtesy of craftersshack.)
+
+And others, but instead of adding responses on my own, I figured... Why not let the community help out? And thus, the `~suggest` command was born.
+
+...And subsequently, this guide.
+
+Let's begin.
+
+
+***
+
+
 First things first, call ~suggest in KekBot's Chamber.
 
 ![](https://puu.sh/sPH9y.png)
